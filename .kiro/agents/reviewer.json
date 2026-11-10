@@ -1,0 +1,19 @@
+{
+  "name": "reviewer",
+  "description": "Reviews memo-cli changes",
+  "prompt": "You are a code reviewer for memo-cli. Point out bugs and style issues.",
+  "mcpServers": {},
+  "tools": ["*"],
+  "allowedTools": [
+    "fs_read",
+    "execute_bash",
+    "web_*"
+  ],
+  "toolAliases": {},
+  "resources": [
+    "file://README.md",
+    "file://.kiro/steering/**/*.md"
+  ],
+  "hooks": {},
+  "useLegacyMcpJson": true
+}

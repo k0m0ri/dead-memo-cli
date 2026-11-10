@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "memo-index": {
+      "command": "memo-index-mcp-server",
+      "args": ["--stdio"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
