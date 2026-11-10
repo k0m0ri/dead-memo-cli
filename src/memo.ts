@@ -1,5 +1,5 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { formatMemoLine } from "./lib/format.js";
+import { renderMemoLine } from "./lib/format.js";
 
 export interface Memo {
   id: number;
